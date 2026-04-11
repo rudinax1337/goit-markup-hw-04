@@ -461,6 +461,11 @@ a {
   background-color: #31d0aa;
 }
 
+.footer-social-link .team-social-icon {
+  width: 24px;
+  height: 24px;
+}
+
 .footer-socials-icon {
   fill: #f4f4fd;
 }
